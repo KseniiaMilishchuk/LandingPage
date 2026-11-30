@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopper</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__top">
+                <a href="index.html" class="header__logo">
+                    <img src="./icon/Shopper.svg" alt="Shopper logo">
+                </a>
+                <div class="header__right">
+                    <form action="#" method="get" class="header__form">
+                        <input type="search" name="search" placeholder="Search Items" class="header__form-input">
+                        <button type="submit" class="header__form-btn">
+                            <img src="./icon/search.svg" alt="Search icon">
+                        </button>
+                    </form>
+                    <a href="#" class="header__action header__action--cart">
+                        <img src="./icon/Shopping-bag.svg" alt="Shopping bag">
+                        <span>0 Items Added</span>
+                    </a>
+                    <a href="#" class="header__action header__action--login">
+                        <img src="./icon/Profile.svg" alt="User icon">
+                        <span>Login or Sign Up</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+            <nav class="header__nav">
+                <div class="container header__nav-container">
+                    <ul class="header__menu">
+                        <li class="header__item"><a class="header__link" href="">Features</a></li>
+                        <li class="header__item"><a class="header__link" href="#">Products</a></li>
+                        <li class="header__item"><a class="header__link" href="#">Blog</a></li>
+                        <li class="header__item"><a class="header__link" href="#">About</a></li>
+                    </ul>
+                </div>
+            </nav>
+    </header>
+    <main class="page">
+        <section class="page__intro intro">
+            <div class="intro__container container">
+                <div class="intro__body">
+                    <div class="intro__content">
+                        <div class="intro__title-block">
+                            <div class="intro__title">Discover Our Latest  Products</div>
+                            <p class="intro__text">Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product</p>
+                            <a href="#" class="intro__btn">Buy now</a>
+                        </div>
+                        <div class="intro__review">
+                            <div class="intro__review-images">
+                                <img class="intro__review-img" src="./image/avatar2.png" alt="user review">
+                                <img class="intro__review-img" src="./image/avatar3.png" alt="user review">
+                                <img class="intro__review-img" src="./image/avatar4.png" alt="user review">
+                                <img class="intro__review-img" src="./image/avatar5.png" alt="user review">
+                            </div>
+                            <div class="intro__review-text">
+                                <span>15k Well</span>
+                                <span>Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="intro__media">
+                        <div class="intro__image-box">
+                            <img class="intro__img" src="./image/redEarphones.png" alt="Red Beats Headphones">
+                            <div class="intro__price">$50</div>
+                            <img class="intro__curve-text" src="./icon/curve-text.svg" alt="Red Beats M19c2zm/a">
+                            <img class="intro__star intro__star--top" src="./icon/Star.svg" alt="star">
+                            <img class="intro__star intro__star--bottom" src="./icon/Star.svg" alt="star">
+                            <a class="intro__video" href="#">
+                                <div class="intro__video-icon">
+                                    <img class="intro__video-img" src="./image/avatar1.png" alt="User">
+                                    <img src="./icon/green.svg" alt="decoration" class="intro__video-arc">
+                                </div>
+                                <span class="intro__video-text">Play Video</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="page__featured featured">
+            <div class="featured__container container">
+                <div class="featured__body">
+                    <div class="featured__content-block">
+                        <h3 class="featured__product-title">Apple Wireless AirPod</h3>
+                        <div class="featured__product-image">
+                            <img src="./image/Rectangle 17.jpg" alt="AirPods Apple" class="featured__product-img">
+                            <img src="./image/Rectangle 15.jpg" alt="AirPods" class="featured__product-img">
+                            <img src="./image/Rectangle 16.jpg" alt="Black Earphones" class="featured__product-img">
+                        </div>
+                        <div class="featured__price">
+                            <span class="featured__price-label">Price:</span>
+                            <data value="45.99" class="featured__price-value">$45.99</data>
+                        </div>
+                    </div>
+                    <div class="featured__info-block">
+                        <div class="featured__text">
+                            <h2 class="featured__title">Our Featured Products</h2>
+                            <p class="featured__description">Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product</p>
+                        </div>
+                        <div class="featured__buttons">
+                            <button type="button" class="featured__btn">Add to cart</button>
+                            <a href="#" class="featured__link">View more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="page__sellers sellers">
+            <div class="sellers__container container">
+                <div class="sellers__body">
+                    <div class="sellers__header">
+                        <h2 class="sellers__title">Top Sellers</h2>
+                        <div class="sellers__filters">
+                            <button class="sellers__tab sellers__tab--active" type="button">Top Picks</button>
+                            <button class="sellers__tab" type="button">Watches</button>
+                        </div>
+                    </div>
+                    <div class="sellers__content">
+                        <div class="sellers__goods">
+                            <article class="product__card">
+                                <div class="product__box product__box--green">
+                                    <div class="product__image">
+                                        <img src="./image/sellers-headphones.png" alt="Boat Rockerz 333" class="product__img">
+                                    </div>
+                                    <span class="product__label product__label--green">Save 60%</span>
+                                    <div class="product__info-block">
+                                        <h3 class="product__info-title">Boat Rockerz 333</h3>
+                                        <div class="product__rating">
+                                            <img src="./icon/5star.svg" alt="5 stars rating" class="product__stars">
+                                            <span class="product__reviews">75 Reviews</span>
+                                        </div>
+                                        <span class="product__price">$20</span>
+                                    </div>
+                                </div>
+                                <button class="product__button" type="button">Add to cart</button>
+                            </article>
+                             <article class="product__card">
+                                <div class="product__box product__box--blue">
+                                    <div class="product__image">
+                                        <img src="./image/black-airphones.png" alt="BBoat kerz 234" class="product__img">
+                                    </div>
+                                    <div class="product__info-block">
+                                        <h3 class="product__info-title">Boat kerz 234</h3>
+                                        <div class="product__rating">
+                                            <img src="./icon/5star.svg" alt="5 stars rating" class="product__stars">
+                                            <span class="product__reviews">75 Reviews</span>
+                                        </div>
+                                        <span class="product__price">$40</span>
+                                    </div>
+                                </div>
+                                <button class="product__button" type="button">Add to cart</button>
+                            </article>
+                             <article class="product__card">
+                                <div class="product__box product__box--purple">
+                                    <div class="product__image">
+                                        <img src="./image/pink-earphones.png" alt="Boat Rockerz 323" class="product__img">
+                                    </div>
+                                    <span class="product__label product__label--purple">Save 40%</span>
+                                    <div class="product__info-block">
+                                        <h3 class="product__info-title">Boat Rockerz 323</h3>
+                                        <div class="product__rating">
+                                            <img src="./icon/5star.svg" alt="5 stars rating" class="product__stars">
+                                            <span class="product__reviews">83 Reviews</span>
+                                        </div>
+                                        <span class="product__price">$30</span>
+                                    </div>
+                                </div>
+                                <button class="product__button" type="button">Add to cart</button>
+                            </article>
+                        </div>
+                        <button class="sellers__arrow sellers__arrow--next" type="button">
+                            <img src="./icon/arrow.svg" alt="next slide">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="page__trending trending">
+            <div class="trending__container container">
+                <div class="trending__body">
+                    <div class="trending__header">
+                        <h2 class="trending__title">Trending Earphones</h2>
+                        <div class="trending__filters">
+                            <button class="trending__tab trending__tab--active" type="button">Earbuds</button>
+                            <button class="trending__tab" type="button">Wireless</button>
+                            <button class="trending__tab" type="button">Wired</button>
+                        </div>
+                    </div>
+                    <div class="trending__content">
+                        <div class="trending__goods">
+                            <article class="product__card">
+                                <div class="product__box product__box--grey">
+                                    <div class="product__image">
+                                        <img src="./image/greyAirPods1.png" alt="Boat Rockerz 333" class="product__img">
+                                    </div>
+                                    <span class="product__label product__label--green">Save 60%</span>
+                                    <div class="product__info-block">
+                                        <h3 class="product__info-title">Boat Rockerz 333</h3>
+                                        <div class="product__rating">
+                                            <img src="./icon/5star.svg" alt="5 star rating" class="product__stars">
+                                            <span class="product__reviews">75 Reviews</span>
+                                        </div>
+                                        <span class="product__price">$20</span>
+                                    </div>
+                                </div>
+                                <button class="product__button" type="button">Add to cart</button>
+                            </article>
+                             <article class="product__card">
+                                <div class="product__box product__box--lightblue">
+                                    <div class="product__image">
+                                        <img src="./image/black-airphones.png" alt="BBoat kerz 234" class="product__img">
+                                    </div>
+                                    <div class="product__info-block">
+                                        <h3 class="product__info-title">Boat kerz 234</h3>
+                                        <div class="product__rating">
+                                            <img src="./icon/5star.svg" alt="5 stars rating" class="product__stars">
+                                            <span class="product__reviews">75 Reviews</span>
+                                        </div>
+                                        <span class="product__price">$40</span>
+                                    </div>
+                                </div>
+                                <button class="product__button" type="button">Add to cart</button>
+                            </article>
+                             <article class="product__card">
+                                <div class="product__box product__box--mint">
+                                    <div class="product__image">
+                                        <img src="./image/greyAirPods2.png" alt="Boat Rockerz 323" class="product__img">
+                                    </div>
+                                    <span class="product__label product__label--mint">Save 40%</span>
+                                    <div class="product__info-block">
+                                        <h3 class="product__info-title">Boat Rockerz 323</h3>
+                                        <div class="product__rating">
+                                            <img src="./icon/5star.svg" alt="5 stars rating" class="product__stars">
+                                            <span class="product__reviews">83 Reviews</span>
+                                        </div>
+                                        <span class="product__price">$30</span>
+                                    </div>
+                                </div>
+                                <button class="product__button" type="button">Add to cart</button>
+                            </article>
+                        </div>
+                        <button class="trending__arrow trending__arrow--next" type="button">
+                            <img src="./icon/arrow.svg" alt="next slide">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="page__new new">
+            <div class="container">
+                <h2 class="new__title">New Launches</h2>
+            </div>
+            <div class="new__body">
+                <div class="new__container container">
+                    <button class="new__arrow new__arrow--prev" type="button">
+                        <img src="./icon/arrow-prev.svg" alt="Previous slide">
+                    </button>
+                    <div class="new__box">
+                        <div class="new__content-block">
+                            <div class="new__images">
+                                <img src="./image/Airdrop1.jpg" alt="Airdrop 500 Anc" class="new__img">
+                                <img src="./image/Airdrop-black.jpg" alt="Airdrop 500 Anc" class="new__img">
+                            </div>
+                        </div>
+                        <div class="new__info-block">
+                            <h3 class="new__info-title">Airdrop 500 Anc</h3>
+                            <p class="new__info-description">Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product ... <a href="" class="new__info-link">Read More</a>
+                            </p>
+                            <div class="new__price">
+                                <span class="new__price-label">Price:</span>
+                                <data value="69.99" class="new__price-value">$69.99</data>
+                            </div>
+                            <div class="new__colors">
+                                <span class="new__color new__color--black new__color--active"></span>
+                                <span class="new__color new__color--yellow"></span>
+                                <span class="new__color new__color--blue"></span>
+                            </div>
+                            <div class="new__buttons">
+                                <button class="new__btn" type="button">Add to cart</button>
+                                <a href="" class="new__btn-link">Explore More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="new__arrow new__arrow--next" type="button">
+                        <img src="./icon/arrow-next.svg" alt="next slide">
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__box">
+                <div class="footer__head">
+                    <h3 class="footer__text">Ready to get started?</h3>
+                    <a href="" class="footer__link-btn">Get started</a>
+                </div>
+                <div class="footer__body">
+                    <div class="footer__top">
+                        <div class="footer__subscribe">
+                            <h4 class="footer__subscribe-title">Subscribe to our Website</h4>
+                            <form action="#" method="post" class="footer__form">
+                                <input type="email" placeholder="Email address" class="footer__input">
+                                <button class="footer__btn" type="submit">
+                                    <img src="./icon/arrow-next.svg" alt="arrow icon">
+                                </button>
+                            </form>
+                        </div>
+                        <div class="footer__menu">
+                            <div class="footer__column">
+                                <h4 class="footer__label">Services</h4>
+                                <nav class="footer__nav">
+                                    <ul class="footer__list">
+                                        <li class="footer__item"><a href="#" class="footer__item-link">Email Marketing</a></li>
+                                        <li class="footer__item"><a href="#" class="footer__item-link">Campaigns</a></li>
+                                        <li class="footer__item"><a href="#" class="footer__item-link">Branding</a></li>
+                                        <li class="footer__item"><a href="#" class="footer__item-link">Offline</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                            <div class="footer__column">
+                                <h4 class="footer__label">About</h4>
+                                <nav class="footer__nav">
+                                    <ul class="footer__list">
+                                        <li class="footer__item"><a href="#" class="footer__item-link">Our Story</a></li>
+                                        <li class="footer__item"><a href="#" class="footer__item-link">Benefits</a></li>
+                                        <li class="footer__item"><a href="#" class="footer__item-link">Team</a></li>
+                                        <li class="footer__item"><a href="#" class="footer__item-link">Careers</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                            <div class="footer__column">
+                                <h4 class="footer__label">Help</h4>
+                                <nav class="footer__nav">
+                                    <ul class="footer__list">
+                                        <li class="footer__item"><a href="#" class="footer__item-link">FAQs</a></li>
+                                        <li class="footer__item"><a href="#" class="footer__item-link">Contact Us</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer__bottom">
+                        <div class="footer__legal">
+                            <a href="#" class="footer__legal-link">Terms & Conditions</a>
+                            <a href="#" class="footer__legal-link">Privacy Policy</a>
+                        </div>
+                        <div class="footer__social">
+                            <a href="#" class="footer__social-link">
+                                <img src="./icon/facebook.svg" alt="facebook" class="footer__icon">
+                            </a>
+                            <a href="#" class="footer__social-link">
+                                <img src="./icon/twitter.svg" alt="twitter" class="footer__icon">
+                            </a>
+                            <a href="#" class="footer__social-link">
+                                 <img src="./icon/instagram.svg" alt="instagram" class="footer__icon">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

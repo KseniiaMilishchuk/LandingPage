@@ -1,0 +1,128 @@
+.header__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 55px;
+}
+
+.header__right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header__form {
+    display: flex;
+    align-items: center;
+    box-shadow: 0px 15px 50px rgba(46, 131, 158, 0.07);
+    border-radius: 10px;
+    padding: 0 18px 0 32px;
+    width: 320px;
+    height: 60px;
+    
+}
+.header__form-input {
+    line-height: 60px;
+    font-size: 16px;
+    font-weight: 500;
+    width: 100%;
+    flex-grow: 1;
+    border: none;
+    outline: none;
+
+    &::-webkit-search-decoration,
+    &::-webkit-search-cancel-button,
+    &::-webkit-search-results-button,
+    &::-webkit-search-results-decoration {
+        display: none;
+    }
+    
+
+}
+.header__form-input::placeholder {
+    color: #292930;
+    opacity: 0.20;
+}
+
+.header__form-btn {
+    background-color: #10B981;
+    border-radius: 5px;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header__action {
+    display: flex;
+    align-items: center;
+    border: 1px solid #10B981;
+    border-radius: 30px;
+    gap: 15px;
+    padding: 0px 35px;
+    line-height: 1.2;
+    height: 60px;
+    font-size: 16px;
+
+}
+.header__action--cart {
+    color: #2B2626;
+}
+
+.header__action--login {
+    background-color: #10B981;
+    color: #fff;
+    box-shadow: 0px 10px 35px rgba(0, 0, 0, 0.1);
+    transition: all 0.5s ease 0s;
+}
+.header__action--login:hover {
+    background-color: #1da678;
+}
+
+.header__nav {
+    background-color: #13a675;
+    margin-top: 65px;
+    height: 80px;
+    width: 100%;
+
+}
+.header__nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+.header__menu {
+    display: flex;
+    align-items: center;
+    gap: 75px;
+}
+.header__item {
+    position: relative;
+    text-decoration: none;
+}
+.header__item::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 2px;
+    border-radius: 4px;
+    background-color: #fff;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.header__item:hover::after{
+    opacity: 1;
+    visibility: visible;
+}
+.header__link {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+    line-height: 1.4;
+}

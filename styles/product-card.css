@@ -1,0 +1,136 @@
+.product__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 345px;
+    gap: 30px;
+    transition: transform 0.5s ease 0s;
+}
+.product__card:hover {
+    transform: scale(1.05);
+}
+
+.product__box {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    
+}
+.product__box--green {
+    background-color: #ECFEF4;
+
+}
+.product__box--blue {
+    background-color: #C9F2FF;
+
+}
+.product__box--purple {
+    background-color: #E5D5FF;
+    
+}
+.product__box--grey {
+    background-color: #E0EFFF;
+}
+.product__box--lightblue {
+    background-color: #E8F9FF;
+}
+.product__box--mint {
+    background-color: #D3FBFB;
+}
+.product__image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.product__img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+.product__label {
+    position: absolute;
+    right: 20px;
+    top: 13px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.product__label--green{
+    background-color: #10B981;
+}
+.product__label--purple {
+    background-color: #845EC2;
+}
+.product__label--mint {
+    background-color: #08BDBE;
+}
+.product__info-block {
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 21px 18px 21px;
+    padding: 24px 20px;
+    border-radius: 15px;
+
+}
+.product__info-title {
+    font-size: 19px;
+    font-weight: 500;
+}
+.product__rating {
+    display: flex;
+    gap: 13px;
+}
+.product__stars {
+    max-width: 93px;
+}
+.product__reviews {
+    color: #888888;
+    font-size: 11px;
+    font-weight: 500;
+
+}
+.product__price {
+    font-size: 19px;
+    font-weight: 600;
+}
+.product__button {
+    background-color: #10B981;
+    color: #fff;
+    font-size: 19px;
+    font-weight: 600;
+    border-radius: 10px;
+    box-shadow: 0px 25px 50px rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 70px;
+    padding: 0 20px;
+    width: 100%;
+}
+.product__button:hover {
+    background-color: #009663;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 176, 116, 0.3);
+    transform: scale(1.03); 
+}
+.product__button:active {
+    transform: translateY(0); 
+    box-shadow: 0 2px 5px rgba(0, 176, 116, 0.3);
+}
+

@@ -1,0 +1,75 @@
+/* --- СУЧАСНИЙ OPTIMIZED RESET --- */
+
+/* 1. Загальне обнулення відступів та рамок */
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Запобігаємо багам зі sizing для псевдоелементів */
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 3. Базові налаштування для HTML та Body */
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 1.5; /* Замість колишнього 1, щоб текст мав правильне повітря */
+    -webkit-font-smoothing: antialiased; /* Для ідеального згладжування шрифтів */
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #FFFFFF;
+    color: #292930;
+}
+
+/* 4. Наслідування шрифтів для форм та кнопок */
+input,
+button,
+textarea,
+select {
+    font-family: inherit;
+    font-size: inherit;
+}
+
+/* 5. Видалення дефолтних стилів списків і посилань */
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 6. Поведінка картинок та інтерактиву */
+img {
+    max-width: 100%;
+    display: block;
+    vertical-align: top;
+}
+
+button {
+    cursor: pointer;
+    background: none;
+} */
+
+/* 7. Прибираємо системні крестики в інпутах пошуку (IE/Edge) */
+input::-ms-clear {
+    display: none;
+} 
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
